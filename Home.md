@@ -1,0 +1,3 @@
+# Codecademy Project - Recommendation Software - Wiki
+
+I may or may not use this wiki instead of the readme file...
